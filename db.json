@@ -1,0 +1,15 @@
+{
+  "users": [
+    { "id": 1, "name": "Asha", "email": "asha@company.com", "password": "Pass@123", "role": "Employee" },
+    { "id": 2, "name": "Ravi", "email": "ravi@company.com", "password": "Pass@123", "role": "Employee" },
+    { "id": 3, "name": "Admin", "email": "admin@company.com", "password": "Admin@123", "role": "Admin" }
+  ],
+  "rooms": [
+    { "id": 1, "name": "room 1", "capacity": 10, "floor": 2, "equipment": ["Projector", "Whiteboard"], "active": true },
+    { "id": 2, "name": "room 2", "capacity": 4, "floor": 1, "equipment": ["TV"], "active": true },
+    { "id": 3, "name": "room 3", "capacity": 16, "floor": 3, "equipment": ["Projector", "Video Conferencing", "Whiteboard"], "active": true }
+  ],
+  "bookings": [
+    { "id": 1, "roomId": 1, "userId": 1, "title": "Sprint planning", "date": "2026-11-25", "start": "10:00", "end": "11:00" }
+  ]
+}

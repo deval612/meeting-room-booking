@@ -1,1 +1,259 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg: #f4f6f9;
+  --surface: #ffffff;
+  --border: #dfe4ec;
+  --text: #1e293b;
+  --muted: #64748b;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --radius: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: #0f172a;
+  color: #fff;
+  padding: 0.85rem 2rem;
+}
+
+.navbar .brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #60a5fa;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.navbar nav a {
+  color: #cbd5e1;
+  text-decoration: none;
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+  background: #1e293b;
+  color: #fff;
+}
+
+.navbar .user-box {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 2rem auto;
+  padding: 0 1.25rem;
+}
+
+h2 { font-size: 1.55rem; margin-bottom: 0.35rem; }
+h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.subtitle { color: var(--muted); margin-bottom: 1.25rem; font-size: 0.95rem; }
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.auth-card {
+  max-width: 420px;
+  margin: 4.5rem auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2rem;
+}
+
+.auth-card h2,
+.auth-card .subtitle { text-align: center; }
+
+.demo-creds {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.85rem;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 0.85rem;
+  margin-bottom: 0.3rem;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+.grid-3, .filter-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+.filter-bar label { margin-top: 0; }
+.form-card { max-width: 640px; }
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  padding: 0.6rem 1.15rem;
+}
+
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.auth-card button[type="submit"],
+.form-card button[type="submit"] {
+  width: 100%;
+  margin-top: 1.25rem;
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+.btn-secondary { background: #e2e8f0; color: #1e293b; }
+.btn-sm { padding: 0.38rem 0.75rem; font-size: 0.82rem; background: #e2e8f0; color: #1e293b; }
+.btn-warn { background: var(--danger); color: #fff; }
+.btn-warn:hover:not(:disabled) { background: var(--danger-hover); }
+
+.actions, .card-actions { display: flex; gap: 0.6rem; margin-top: 1rem; }
+
+.room-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.15rem;
+  margin-top: 0.75rem;
+}
+
+.room-card { display: flex; flex-direction: column; justify-content: space-between; margin-bottom: 0; }
+.room-card.inactive { opacity: 0.65; background: #f8fafc; }
+.card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
+
+.badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.badge-active { background: #dcfce7; color: #166534; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.75rem 0 1rem; }
+
+.tag {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  font-size: 0.78rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: 5px;
+}
+
+.err { display: block; color: var(--danger); font-size: 0.8rem; margin-top: 0.25rem; }
+
+.alert-error {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  border-radius: 6px;
+}
+
+.alert-success {
+  margin-top: 1rem;
+  padding: 0.75rem 1rem;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  border-radius: 6px;
+}
+
+.timeline-grid {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.slot-row {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.55rem 1rem;
+  border-bottom: 1px solid #eef2f6;
+  font-size: 0.9rem;
+}
+
+.slot-time { font-family: monospace; font-weight: 600; min-width: 115px; }
+.slot-free { background: #f8fafc; color: #15803d; }
+.slot-booked { background: #fef2f2; color: #991b1b; }
+
+.table-wrap { padding: 0; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; text-align: left; font-size: 0.92rem; }
+th, td { padding: 0.85rem 1rem; border-bottom: 1px solid var(--border); }
+th { background: #f8fafc; font-weight: 700; color: #475569; }
+.empty-cell, .empty-state { text-align: center; color: var(--muted); padding: 2rem; }
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
